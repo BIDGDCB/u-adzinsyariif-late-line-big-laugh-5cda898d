@@ -1,7 +1,9 @@
 # Late Line, Big Laugh
 
-[![make.fun](https://img.shields.io/badge/make.fun-Late%20Line%2C%20Big%20Laugh-blue)](https://make.fun/c/u-adzinsyariif-late-line-big-laugh-5cda898d?ref=6s2kbv28&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
-[![owner](https://img.shields.io/badge/owner-BIDGDCB-orange)](https://github.com/BIDGDCB)
+[![make.fun · u-adzinsyariif-late-line-big-laugh-5cda898d](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
+[![rank](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/BIDGDCB/u-adzinsyariif-late-line-big-laugh-5cda898d/rank.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
+[![reward](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/BIDGDCB/u-adzinsyariif-late-line-big-laugh-5cda898d/reward.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
+
 
 A make.fun entry for **Late Line, Big Laugh**: write the funniest one-line excuse for being late to work. The judge picks the wittiest on-subject line.
 
